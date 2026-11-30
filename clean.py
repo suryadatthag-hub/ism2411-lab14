@@ -1,10 +1,15 @@
-# Self-Assessment
-# 1. Filling is the hardest choice for me. I'd check why the values are
-#    missing and whether typical quantities differ by product category.
-# 2. Yes. I explained why missing order IDs and dates matter, why I filled
-#    missing quantities, and why I kept returns but removed placeholders.
-# 3. I didn't expect the maximum quantity to be 9,999. One placeholder
-#    like that can make total revenue look much higher than it really is.
+# Self Assessment
+#
+# 1. The filling is the most difficult area for me. I would investigate
+#    why some values are missing and if there are any standard amounts
+#    that vary across product types.
+#
+# 2. Yes. I described the importance of order ID and date not being
+#    missing. I also described why missing quantity values were filled
+#    and why returns were retained but the missing values were deleted.
+#
+# 3. I was unaware that the max quantity was 9,999. A missing value
+#    such as this can significantly distort the total revenue value.
 
 import pandas as pd
 
