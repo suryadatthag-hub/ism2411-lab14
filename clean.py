@@ -19,8 +19,6 @@ df.info()
 print(df.isnull().sum())
 
 # Order ID is missing in 31 rows, and Order Date is missing in 25 rows.
-# Quantity Sold is missing in 94 rows, and Customer ID is missing in 362.
-# Unit Price is stored as text but needs to be a float for calculations.
 
 # Exercise 2
 df.columns = df.columns.str.lower().str.replace(" ", "_")
@@ -59,10 +57,7 @@ print("Shape after removing duplicates:", df.shape)
 
 # Exercise 6
 print(df.describe())
-# The maximum quantity of 9,999 is a data entry placeholder. Remove those
-# rows because including them would inflate total sales and revenue.
-# The negative minimum revenue comes from returns. Keep those rows
-# because the money was refunded and should reduce net sales.
+
 df = df[df["quantity_sold"] != 9999]
 
 # Exercise 7
